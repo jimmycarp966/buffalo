@@ -1,0 +1,31 @@
+{
+  "owner": "jimmycarp966",
+  "ownerId": 224327343,
+  "defaultBranch": "main",
+  "requiredWorkflows": [
+    {
+      "file": "controles-merge.yml",
+      "job": "Validar PR"
+    }
+  ],
+  "requiredStatuses": [
+    "Vercel"
+  ],
+  "postMergeWorkflows": [],
+  "releaseTests": [],
+  "releaseFiles": [],
+  "projectCheck": {
+    "install": [
+      "npm",
+      "ci",
+      "--ignore-scripts",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "command": [
+      "npm",
+      "run",
+      "type-check"
+    ]
+  }
+}
